@@ -14,7 +14,7 @@
     "description": "Rt.78, Route 22 to Drift Road/Dale Road",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692276+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679408+00:00"
   },
   {
     "id": "opp-82ee82d909e0",
@@ -31,41 +31,7 @@
     "description": "South Main Street, Bridge Over Washington Secondary (Conrail)",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692274+00:00"
-  },
-  {
-    "id": "opp-ba41e28c0a2b",
-    "title": "F \u2014 158 \u2014 2026 \u2014 REPLACEMENT OF BRIDGE U \u2014 70 ON COUNTY ROUTE 539 (OLD YORK ROAD) OVER ASSUNPINK CREEK IN THE TOWNSHIPS OF MILLSTONE AND UPPER FREEHOLD, MONMOUTH COUNTY, NEW JERSEY AND IN THE TOWNSHIPS OF EAST WINDSOR",
-    "source_id": "county-monmouth",
-    "source_name": "Monmouth County Purchasing",
-    "county": "Monmouth",
-    "due_date_raw": "12/9/2026",
-    "due_date": "12/9/2026",
-    "url": "https://pol.co.monmouth.nj.us/BidDetails?ID=F-158-2026&BidType=0",
-    "access_type": "Public access",
-    "record_type": "construction",
-    "contract_number": "F \u2014 158 \u2014 2026",
-    "description": "REPLACEMENT OF BRIDGE U \u2014 70 ON COUNTY ROUTE 539 (OLD YORK ROAD) OVER ASSUNPINK CREEK IN THE TOWNSHIPS OF MILLSTONE AND UPPER FREEHOLD, MONMOUTH COUNTY, NEW JERSEY AND IN THE TOWNSHIPS OF EAST WINDSOR",
-    "doc_url": "",
-    "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692337+00:00"
-  },
-  {
-    "id": "opp-5736999b1032",
-    "title": "F \u2014 154 \u2014 2026 \u2014 INTERSECTION IMPROVEMENTS AT COUNTY ROUTE 20 (BROAD AND SOUTH STREETS) AND MAIN STREET BOROUGH OF MANASQUAN, MONMOUTH COUNTY, NEW JERSEY",
-    "source_id": "county-monmouth",
-    "source_name": "Monmouth County Purchasing",
-    "county": "Monmouth",
-    "due_date_raw": "12/9/2026",
-    "due_date": "12/9/2026",
-    "url": "https://pol.co.monmouth.nj.us/BidDetails?ID=F-154-2026&BidType=0",
-    "access_type": "Public access",
-    "record_type": "construction",
-    "contract_number": "F \u2014 154 \u2014 2026",
-    "description": "INTERSECTION IMPROVEMENTS AT COUNTY ROUTE 20 (BROAD AND SOUTH STREETS) AND MAIN STREET BOROUGH OF MANASQUAN, MONMOUTH COUNTY, NEW JERSEY",
-    "doc_url": "",
-    "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692335+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679407+00:00"
   },
   {
     "id": "opp-b79e92d580fe",
@@ -99,7 +65,7 @@
     "description": "Contract 2026 \u2014 30 Atlantic City Expressway (ACE) 2026 ACX West Maintenance Yard Salt Dome Replacement",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692347+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679448+00:00"
   },
   {
     "id": "opp-d69b4e964c74",
@@ -116,7 +82,7 @@
     "description": "ON \u2014 CALL CONTRACT FOR CONCRETE CURBS, SIDEWALKS AND DRIVEWAYS (NEW, REMOVAL, REPAIR, REPLACEMENT) AT VARIOUS MONMOUTH COUNTY LOCATIONS FOR THE PERIOD BEGINNING ON OR ABOUT JANUARY 1, 2027 THROUGH DEC",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692339+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679447+00:00"
   },
   {
     "id": "opp-5b81ca0356f1",
@@ -150,7 +116,24 @@
     "description": "Contract 2026 \u2014 34 Purchase and Delivery Light Duty (14,999 GVWR or Less) and Heavy Duty (15,000 GVWR or Greater) Parts with Related Accessories for Vehicles and Equipment",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692349+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679449+00:00"
+  },
+  {
+    "id": "opp-99bca82bcad1",
+    "title": "Contract 2026 \u2014 33 Professional Services for Construction Management and Construction Inspection Services for Atlantic City International Airport Taxiway R Phase II",
+    "source_id": "state-sjta",
+    "source_name": "South Jersey Transportation Authority",
+    "county": "Atlantic",
+    "due_date_raw": "01/13/2027",
+    "due_date": "01/13/2027",
+    "url": "https://www.bidexpress.com/solicitations/50327",
+    "access_type": "BidExpress",
+    "record_type": "professional_services",
+    "contract_number": "2026 \u2014 33 Professional Services for Construction Management and Construction Inspection Services for Atlantic City International Airport Taxiway R Phase II",
+    "description": "Contract 2026 \u2014 33 Professional Services for Construction Management and Construction Inspection Services for Atlantic City International Airport Taxiway R Phase II",
+    "doc_url": "",
+    "status": "open",
+    "crawled_at": "2026-12-10T00:38:12.175419+00:00"
   },
   {
     "id": "opp-fda2e5593deb",
@@ -167,7 +150,7 @@
     "description": "",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692247+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679384+00:00"
   },
   {
     "id": "opp-e73121e39437",
@@ -184,7 +167,7 @@
     "description": "",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692260+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679398+00:00"
   },
   {
     "id": "opp-51d385b1d379",
@@ -201,7 +184,7 @@
     "description": "",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692267+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679403+00:00"
   },
   {
     "id": "opp-beb6543165a1",
@@ -218,7 +201,7 @@
     "description": "",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692265+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679401+00:00"
   },
   {
     "id": "opp-f61bd1a8d714",
@@ -235,7 +218,7 @@
     "description": "",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692263+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679400+00:00"
   },
   {
     "id": "opp-5d6d7e81a4f8",
@@ -252,7 +235,7 @@
     "description": "",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692270+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679404+00:00"
   },
   {
     "id": "opp-217a58a2538d",
@@ -269,7 +252,7 @@
     "description": "",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692272+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679406+00:00"
   },
   {
     "id": "opp-0e3a003b5a06",
@@ -1765,7 +1748,7 @@
     "description": "Contract 3 Solicitations",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-06-16T15:11:13.036627+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679450+00:00"
   },
   {
     "id": "opp-eed2df277d6b",
@@ -3720,7 +3703,7 @@
     "description": "Contract No. T100.623 Bridge Deck Repairs and Resurfacing, Milepost 92 to 122 and the Newark Bay \u2014 Hudson County Extension (2027 \u2014 2028)",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692322+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679440+00:00"
   },
   {
     "id": "opp-4aca5d31c4e9",
@@ -3788,7 +3771,7 @@
     "description": "The Delaware River Joint Toll Bridge Commission (DRJTBC) issues this Request for Proposals (RFP) to procure licensing, implementation, and ongoing support for a cloud \u2014 based Enterprise Resource Planning (ERP) solution. DRJTBC intends to replace fragmented legacy systems \u2014 including Tyler Munis, manual Excel \u2014 based processes, and disparate departmental databases \u2014 with an integrated SaaS platform. The ERP will be the system of record and standardized processes across these functional areas: \u2022 A",
     "doc_url": "https://www.drjtbc.org/wp-content/uploads/DRJTBC_C-798A_ERP_RFP.pdf",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692278+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679410+00:00"
   },
   {
     "id": "opp-84fb79c14e0a",
@@ -3805,7 +3788,7 @@
     "description": "Multi \u2014 Project Solicitation Order for Professional Services No. T3301 Supervision of Construction Services for Contract No. T200.748 Roadway Resurfacing Milepost 83 to 122 Section 15 (2027) And Order for Professional Services No. T4161 Supervision of Construction Services for Contract No. T200.765 Roadway Resurfacing Milepost 83 to 122 Section 18 (2027)",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692317+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679436+00:00"
   },
   {
     "id": "opp-c43fc0153d25",
@@ -3924,7 +3907,7 @@
     "description": "RM \u2014 203983 RFB Safety Inspection and Routine Maintenance of Elevators and Dumbwaiters REBID",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692321+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679439+00:00"
   },
   {
     "id": "opp-040299e9b300",
@@ -3941,7 +3924,7 @@
     "description": "RM \u2014 205023 RFB Sand, Stone, Rip Rap and Screened Topsoil",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692318+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679438+00:00"
   },
   {
     "id": "opp-f4b4440bdcf1",
@@ -3975,7 +3958,7 @@
     "description": "Contract No. P100.859 Miscellaneous Structural Repairs Northbound Driscoll Bridge, Str. No. 127.2N Milepost 126.9N to 127.8N",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692315+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679435+00:00"
   },
   {
     "id": "opp-774df1c7347f",
@@ -3992,7 +3975,7 @@
     "description": "Camden City Port Access Truck Route Reconstruction, Camden City, Camden Count... View Advertisement",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692324+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679441+00:00"
   },
   {
     "id": "opp-2f1a36e37fde",
@@ -4009,7 +3992,7 @@
     "description": "Order for Professional Services No. P4345 Supervision of Construction Services for Contract No. P300.717",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692313+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679434+00:00"
   },
   {
     "id": "opp-e4312e31b2fd",
@@ -4026,7 +4009,7 @@
     "description": "RFP# 26 \u2014 55 \u2014 CONSTRUCTION MANAGEMENT / CONSTRUCTION INSPECTION SERVICES FOR C... View Advertisement",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692328+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679443+00:00"
   },
   {
     "id": "opp-72cd6a63899f",
@@ -4043,7 +4026,7 @@
     "description": "Professional engineering services to perform annual National Bridge Inspection Standards Inspections (NBIS) of the Commission\u2019s Toll Bridges (odd years) and Toll \u2014 Supported Bridges (even years) and associated building and roadway facilities. Document Download: Request for Proposals Pre \u2014 Proposals Attendance Sheet ADDENDUM NO. 01 (Adjusts the Not \u2014 to \u2014 Exceed to $730,000) ADDENDUM NO. 02",
     "doc_url": "https://www.drjtbc.org/wp-content/uploads/C-829ARFPFinal.pdf",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692284+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679415+00:00"
   },
   {
     "id": "opp-77ed70ebb13c",
@@ -4060,7 +4043,7 @@
     "description": "RFP Park \u2014 Ride Management Services RM \u2014 205311",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692292+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679421+00:00"
   },
   {
     "id": "opp-162c5d73df00",
@@ -4077,7 +4060,7 @@
     "description": "REQUEST FOR PROPOSALS FOR ENGINEERING SERVICES (Environmental Engineer) View Advertisement",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692331+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679446+00:00"
   },
   {
     "id": "opp-d7912e98849e",
@@ -4094,7 +4077,7 @@
     "description": "CCRFP#26 \u2014 58 \u2014 EXPEND FEDERAL HOME FUNDS TO CREATE AFFORDABLE HOUSING IN CAMDE... View Advertisement",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692330+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679444+00:00"
   },
   {
     "id": "opp-2d540accccc6",
@@ -4111,7 +4094,7 @@
     "description": "Order For Professional Services No. T4277 Supervision of Construction Services for Contract No. T200.694 Roadway Lighting Improvements, New Jersey Turnpike Interchanges 6 and 7",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692286+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679416+00:00"
   },
   {
     "id": "opp-ba62d0eeccef",
@@ -4128,7 +4111,7 @@
     "description": "Contract No. T200.748 Roadway Resurfacing Milepost 83 to 122 Section 15 (2027)",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692298+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679425+00:00"
   },
   {
     "id": "opp-d44440cee349",
@@ -4145,7 +4128,7 @@
     "description": "Contract No. A200.951 Immediate And Scheduled Asphalt Repairs",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692302+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679428+00:00"
   },
   {
     "id": "opp-2bde5cf52bc7",
@@ -4162,7 +4145,7 @@
     "description": "Order for Professional Services No. T4145 Supervision of Construction Services for Contract No. T835.770.201 Construction of Newark Bay \u2014 Hudson County Extension Improvements Program, Construction of Newark Bay \u2014 Hudson County Extension Improvements Program, Newark Bay Bridge, Milepost 1.3 to 2.9",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692294+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679422+00:00"
   },
   {
     "id": "opp-e2f748a0d2e5",
@@ -4179,7 +4162,7 @@
     "description": "RM \u2014 204335 RFB Heavy Duty Truck Spring Parts and Repairs",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692311+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679433+00:00"
   },
   {
     "id": "opp-f45bd62c1bf4",
@@ -4213,7 +4196,7 @@
     "description": "Professional engineering services for various Construction Management / Inspection Services for the construction of a new salt \u2014 storage building, a new vehicle storage building, the renovation of the existing Administration Building, reconstruction of the Oak Street overpass deck, and the upgrade to the Interstate 80 highway lighting system, and deck sealing the two (2) Delaware River crossing structures. Document Download: Request for Proposals Pre \u2014 Proposal Meeting Sign \u2014 In Sheet Schedules ",
     "doc_url": "https://www.drjtbc.org/wp-content/uploads/CM-794ARFPFinal.pdf",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692280+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679412+00:00"
   },
   {
     "id": "opp-d2b95c1103fe",
@@ -4247,7 +4230,7 @@
     "description": "Professional engineering services for various Structural/Civil Engineering Services under a Task Order Agreement. Document Download: Request for Proposals",
     "doc_url": "https://www.drjtbc.org/wp-content/uploads/C-826ARFPFinal.pdf",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692282+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679414+00:00"
   },
   {
     "id": "opp-de7cbe43a1c0",
@@ -4264,7 +4247,7 @@
     "description": "Order for Professional Services No. P4163 Supervision of Construction Services for Contract No. P100.750 Bridge Repairs and Resurfacing, Milepost 126 to 172 (2027 \u2014 2028)",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692296+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679423+00:00"
   },
   {
     "id": "opp-dea2468f08e3",
@@ -4281,7 +4264,7 @@
     "description": "RM \u2014 204890 RFB Underground Utility Locating and Marking Services REBID",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692305+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679430+00:00"
   },
   {
     "id": "opp-ea1a853d09bd",
@@ -4298,7 +4281,7 @@
     "description": "RM \u2014 205410 RFB Auto Body Repairs",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692303+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679429+00:00"
   },
   {
     "id": "opp-acfce3a5e515",
@@ -4315,7 +4298,7 @@
     "description": "RM \u2014 205355 RFB Swenson Spreader Parts",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692309+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679432+00:00"
   },
   {
     "id": "opp-018bd78dba66",
@@ -4332,7 +4315,7 @@
     "description": "R \u2014 205291 RFB Wood BW \u2014 15.72 Batwing Mowers",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692307+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679431+00:00"
   },
   {
     "id": "opp-ae06162bc730",
@@ -4349,7 +4332,7 @@
     "description": "Order for Professional Services No. T4257 Supervision of Construction Services for Contract No. T100.724 Construction of Grade Separated U \u2014 Turns at Milepost 22.97, 43.03, and 46.07 and Relocation of CCMUA Sewer at Milepost 26.13",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692300+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679426+00:00"
   },
   {
     "id": "opp-ddaacf1cd478",
@@ -4366,7 +4349,7 @@
     "description": "ORDER FOR PROFESSIONAL SERVICES NO. A4411 On \u2014 Call Specialized Roofing And Engineering Services",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692288+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679418+00:00"
   },
   {
     "id": "opp-e5c9061ed2d5",
@@ -4383,7 +4366,7 @@
     "description": "Roadway & Streetscape Improvements Along Haddon Ave (Route 561), Borough of H... View Advertisement",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692326+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679442+00:00"
   },
   {
     "id": "opp-70e5a239eaa0",
@@ -4400,7 +4383,24 @@
     "description": "RFP Employee Assistance Program Services RM \u2014 202352 REBID",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-09T06:28:22.692290+00:00"
+    "crawled_at": "2026-12-10T00:38:13.679419+00:00"
+  },
+  {
+    "id": "opp-faa48a4034df",
+    "title": "Contract No. CM \u2014 790A \u2014 Construction Management/Construction Inspection Services for I \u2014 78 Toll Bridge Pennsylvania Pavement Rehabilitation and Stormwater Conveyance System Improvements",
+    "source_id": "state-drjtbc-profserv",
+    "source_name": "DRJTBC Current Procurements",
+    "county": "Warren/Hunterdon/Mercer",
+    "due_date_raw": "January 12, 2027",
+    "due_date": "January 12, 2027",
+    "url": "https://www.drjtbc.org/wp-content/uploads/CM-790ARFPFinal.pdf",
+    "access_type": "Public access",
+    "record_type": "professional_services",
+    "contract_number": "Contract No. CM \u2014 790A",
+    "description": "Professional consulting services in connection with Construction Management/Construction Inspection Services for Contract No. T \u2014 790A: I \u2014 78 Toll Bridge (I \u2014 78 TB) Pennsylvania Pavement Rehabilitation and Stormwater Conveyance System Improvements. Document Download: Request for Proposals",
+    "doc_url": "https://www.drjtbc.org/wp-content/uploads/CM-790ARFPFinal.pdf",
+    "status": "open",
+    "crawled_at": "2026-12-10T00:37:48.671459+00:00"
   },
   {
     "id": "opp-8c8c555cad3c",
@@ -5098,6 +5098,40 @@
     "doc_url": "",
     "status": "expired",
     "crawled_at": "2026-12-03T12:18:36.402412+00:00"
+  },
+  {
+    "id": "opp-ba41e28c0a2b",
+    "title": "F \u2014 158 \u2014 2026 \u2014 REPLACEMENT OF BRIDGE U \u2014 70 ON COUNTY ROUTE 539 (OLD YORK ROAD) OVER ASSUNPINK CREEK IN THE TOWNSHIPS OF MILLSTONE AND UPPER FREEHOLD, MONMOUTH COUNTY, NEW JERSEY AND IN THE TOWNSHIPS OF EAST WINDSOR",
+    "source_id": "county-monmouth",
+    "source_name": "Monmouth County Purchasing",
+    "county": "Monmouth",
+    "due_date_raw": "12/9/2026",
+    "due_date": "12/9/2026",
+    "url": "https://pol.co.monmouth.nj.us/BidDetails?ID=F-158-2026&BidType=0",
+    "access_type": "Public access",
+    "record_type": "construction",
+    "contract_number": "F \u2014 158 \u2014 2026",
+    "description": "REPLACEMENT OF BRIDGE U \u2014 70 ON COUNTY ROUTE 539 (OLD YORK ROAD) OVER ASSUNPINK CREEK IN THE TOWNSHIPS OF MILLSTONE AND UPPER FREEHOLD, MONMOUTH COUNTY, NEW JERSEY AND IN THE TOWNSHIPS OF EAST WINDSOR",
+    "doc_url": "",
+    "status": "expired",
+    "crawled_at": "2026-12-09T06:28:22.692337+00:00"
+  },
+  {
+    "id": "opp-5736999b1032",
+    "title": "F \u2014 154 \u2014 2026 \u2014 INTERSECTION IMPROVEMENTS AT COUNTY ROUTE 20 (BROAD AND SOUTH STREETS) AND MAIN STREET BOROUGH OF MANASQUAN, MONMOUTH COUNTY, NEW JERSEY",
+    "source_id": "county-monmouth",
+    "source_name": "Monmouth County Purchasing",
+    "county": "Monmouth",
+    "due_date_raw": "12/9/2026",
+    "due_date": "12/9/2026",
+    "url": "https://pol.co.monmouth.nj.us/BidDetails?ID=F-154-2026&BidType=0",
+    "access_type": "Public access",
+    "record_type": "construction",
+    "contract_number": "F \u2014 154 \u2014 2026",
+    "description": "INTERSECTION IMPROVEMENTS AT COUNTY ROUTE 20 (BROAD AND SOUTH STREETS) AND MAIN STREET BOROUGH OF MANASQUAN, MONMOUTH COUNTY, NEW JERSEY",
+    "doc_url": "",
+    "status": "expired",
+    "crawled_at": "2026-12-09T06:28:22.692335+00:00"
   },
   {
     "id": "opp-ae81b0c785cf",
