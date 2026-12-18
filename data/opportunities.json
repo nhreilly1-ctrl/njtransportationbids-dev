@@ -14,7 +14,7 @@
     "description": "Rt.78, Route 22 to Drift Road/Dale Road",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827857+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138616+00:00"
   },
   {
     "id": "opp-82ee82d909e0",
@@ -31,7 +31,7 @@
     "description": "South Main Street, Bridge Over Washington Secondary (Conrail)",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827846+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138601+00:00"
   },
   {
     "id": "opp-d69b4e964c74",
@@ -51,23 +51,6 @@
     "crawled_at": "2026-12-16T09:43:47.138107+00:00"
   },
   {
-    "id": "opp-5b81ca0356f1",
-    "title": "INSPECTION, DISASSEMBLY, REHABILITATION, AND RE \u2014 ASSEMBLY OF SIX (6) PUMPS AT VARIOUS LOCATIONS",
-    "source_id": "municipal-trenton",
-    "source_name": "City of Trenton Bid Postings",
-    "county": "Mercer",
-    "due_date_raw": "12/17/2026",
-    "due_date": "12/17/2026",
-    "url": "https://www.trentonnj.org/bids.aspx?bidID=1237",
-    "access_type": "Public access",
-    "record_type": "professional_services",
-    "contract_number": "",
-    "description": "INSPECTION, DISASSEMBLY, REHABILITATION, AND RE \u2014 ASSEMBLY OF SIX (6) PUMPS AT VARIOUS LOCATIONS Bid No. BID2026 \u2014 109 Sealed bids shall be received by Isabel C. Garcia, QPA, Purchasing Agent, for the City of Trenton, County of Mercer, State of New Jersey on DECEMBER 17, 2026, at 11:00 A.M .... [ Re",
-    "doc_url": "",
-    "status": "open",
-    "crawled_at": "2026-12-17T02:03:32.352156+00:00"
-  },
-  {
     "id": "opp-66b757ed45ac",
     "title": "Contract 2026 \u2014 34 Purchase and Delivery Light Duty (14,999 GVWR or Less) and Heavy Duty (15,000 GVWR or Greater) Parts with Related Accessories for Vehicles and Equipment",
     "source_id": "state-sjta",
@@ -82,7 +65,7 @@
     "description": "Contract 2026 \u2014 34 Purchase and Delivery Light Duty (14,999 GVWR or Less) and Heavy Duty (15,000 GVWR or Greater) Parts with Related Accessories for Vehicles and Equipment",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827925+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138673+00:00"
   },
   {
     "id": "opp-7390030cc5c9",
@@ -99,7 +82,7 @@
     "description": "Administration Department 4 Bids LOT LEASE AGREEMENT FOR 505 \u2014 511 FERRY STREET (OWNED BY THE CITY O TRENTON) Bid No. BID2026 \u2014 112 The City of Trenton shall receive sealed bids by Isabel C. Garcia, Purchasing Agent, for the City of Trenton, County of Mercer, State of New Jersey on DECEMBER 29, 2026",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827924+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138671+00:00"
   },
   {
     "id": "opp-99bca82bcad1",
@@ -116,7 +99,7 @@
     "description": "Contract 2026 \u2014 33 Professional Services for Construction Management and Construction Inspection Services for Atlantic City International Airport Taxiway R Phase II",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827927+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138674+00:00"
   },
   {
     "id": "opp-fda2e5593deb",
@@ -2292,7 +2275,7 @@
     "description": "Show Me Open Bids Administration Department Law Department Recreation, Natural Resources, & Culture Water & Sewer Sorted By Category Bid Title Closing Date Bid Number (Ascending) Bid Number (Descending) Show Closed/Awarded/Cancelled Bids:",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827922+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138669+00:00"
   },
   {
     "id": "opp-342171587b35",
@@ -2343,7 +2326,7 @@
     "description": "Contract 2 Solicitations",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827929+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138676+00:00"
   },
   {
     "id": "opp-947626a57573",
@@ -3754,7 +3737,7 @@
     "description": "The Delaware River Joint Toll Bridge Commission (DRJTBC) issues this Request for Proposals (RFP) to procure licensing, implementation, and ongoing support for a cloud \u2014 based Enterprise Resource Planning (ERP) solution. DRJTBC intends to replace fragmented legacy systems \u2014 including Tyler Munis, manual Excel \u2014 based processes, and disparate departmental databases \u2014 with an integrated SaaS platform. The ERP will be the system of record and standardized processes across these functional areas: \u2022 A",
     "doc_url": "https://www.drjtbc.org/wp-content/uploads/DRJTBC_C-798A_ERP_RFP.pdf",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827860+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138619+00:00"
   },
   {
     "id": "opp-84fb79c14e0a",
@@ -3958,7 +3941,7 @@
     "description": "Camden City Port Access Truck Route Reconstruction, Camden City, Camden Count... View Advertisement",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827907+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138659+00:00"
   },
   {
     "id": "opp-2f1a36e37fde",
@@ -3975,7 +3958,7 @@
     "description": "Order for Professional Services No. P4345 Supervision of Construction Services for Contract No. P300.717",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827906+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138655+00:00"
   },
   {
     "id": "opp-e4312e31b2fd",
@@ -3992,7 +3975,7 @@
     "description": "RFP# 26 \u2014 55 \u2014 CONSTRUCTION MANAGEMENT / CONSTRUCTION INSPECTION SERVICES FOR C... View Advertisement",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827912+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138662+00:00"
   },
   {
     "id": "opp-72cd6a63899f",
@@ -4026,7 +4009,7 @@
     "description": "RFP Park \u2014 Ride Management Services RM \u2014 205311",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827882+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138635+00:00"
   },
   {
     "id": "opp-162c5d73df00",
@@ -4060,7 +4043,7 @@
     "description": "CCRFP#26 \u2014 58 \u2014 EXPEND FEDERAL HOME FUNDS TO CREATE AFFORDABLE HOUSING IN CAMDE... View Advertisement",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827918+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138668+00:00"
   },
   {
     "id": "opp-2d540accccc6",
@@ -4077,7 +4060,7 @@
     "description": "Order For Professional Services No. T4277 Supervision of Construction Services for Contract No. T200.694 Roadway Lighting Improvements, New Jersey Turnpike Interchanges 6 and 7",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827879+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138632+00:00"
   },
   {
     "id": "opp-ba62d0eeccef",
@@ -4094,7 +4077,7 @@
     "description": "Contract No. T200.748 Roadway Resurfacing Milepost 83 to 122 Section 15 (2027)",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827888+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138640+00:00"
   },
   {
     "id": "opp-d44440cee349",
@@ -4111,7 +4094,7 @@
     "description": "Contract No. A200.951 Immediate And Scheduled Asphalt Repairs",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827895+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138646+00:00"
   },
   {
     "id": "opp-2bde5cf52bc7",
@@ -4128,7 +4111,7 @@
     "description": "Order for Professional Services No. T4145 Supervision of Construction Services for Contract No. T835.770.201 Construction of Newark Bay \u2014 Hudson County Extension Improvements Program, Construction of Newark Bay \u2014 Hudson County Extension Improvements Program, Newark Bay Bridge, Milepost 1.3 to 2.9",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827890+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138641+00:00"
   },
   {
     "id": "opp-e2f748a0d2e5",
@@ -4145,7 +4128,7 @@
     "description": "RM \u2014 204335 RFB Heavy Duty Truck Spring Parts and Repairs",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827904+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138654+00:00"
   },
   {
     "id": "opp-f45bd62c1bf4",
@@ -4179,7 +4162,7 @@
     "description": "Professional engineering services for various Construction Management / Inspection Services for the construction of a new salt \u2014 storage building, a new vehicle storage building, the renovation of the existing Administration Building, reconstruction of the Oak Street overpass deck, and the upgrade to the Interstate 80 highway lighting system, and deck sealing the two (2) Delaware River crossing structures. Document Download: Request for Proposals Pre \u2014 Proposal Meeting Sign \u2014 In Sheet Schedules ",
     "doc_url": "https://www.drjtbc.org/wp-content/uploads/CM-794ARFPFinal.pdf",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827865+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138623+00:00"
   },
   {
     "id": "opp-d2b95c1103fe",
@@ -4213,7 +4196,7 @@
     "description": "Professional engineering services for various Structural/Civil Engineering Services under a Task Order Agreement. Document Download: Request for Proposals",
     "doc_url": "https://www.drjtbc.org/wp-content/uploads/C-826ARFPFinal.pdf",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827867+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138624+00:00"
   },
   {
     "id": "opp-de7cbe43a1c0",
@@ -4230,7 +4213,7 @@
     "description": "Order for Professional Services No. P4163 Supervision of Construction Services for Contract No. P100.750 Bridge Repairs and Resurfacing, Milepost 126 to 172 (2027 \u2014 2028)",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827891+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138643+00:00"
   },
   {
     "id": "opp-dea2468f08e3",
@@ -4247,7 +4230,7 @@
     "description": "RM \u2014 204890 RFB Underground Utility Locating and Marking Services REBID",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827902+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138653+00:00"
   },
   {
     "id": "opp-ea1a853d09bd",
@@ -4264,7 +4247,7 @@
     "description": "RM \u2014 205410 RFB Auto Body Repairs",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827897+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138648+00:00"
   },
   {
     "id": "opp-acfce3a5e515",
@@ -4281,7 +4264,7 @@
     "description": "RM \u2014 205355 RFB Swenson Spreader Parts",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827899+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138650+00:00"
   },
   {
     "id": "opp-018bd78dba66",
@@ -4298,7 +4281,7 @@
     "description": "R \u2014 205291 RFB Wood BW \u2014 15.72 Batwing Mowers",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827901+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138651+00:00"
   },
   {
     "id": "opp-ae06162bc730",
@@ -4315,7 +4298,7 @@
     "description": "Order for Professional Services No. T4257 Supervision of Construction Services for Contract No. T100.724 Construction of Grade Separated U \u2014 Turns at Milepost 22.97, 43.03, and 46.07 and Relocation of CCMUA Sewer at Milepost 26.13",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827893+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138645+00:00"
   },
   {
     "id": "opp-ddaacf1cd478",
@@ -4332,7 +4315,7 @@
     "description": "ORDER FOR PROFESSIONAL SERVICES NO. A4411 On \u2014 Call Specialized Roofing And Engineering Services",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827881+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138633+00:00"
   },
   {
     "id": "opp-e5c9061ed2d5",
@@ -4349,7 +4332,7 @@
     "description": "Roadway & Streetscape Improvements Along Haddon Ave (Route 561), Borough of H... View Advertisement",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827910+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138661+00:00"
   },
   {
     "id": "opp-70e5a239eaa0",
@@ -4366,7 +4349,7 @@
     "description": "RFP Employee Assistance Program Services RM \u2014 202352 REBID",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827886+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138638+00:00"
   },
   {
     "id": "opp-faa48a4034df",
@@ -4383,7 +4366,7 @@
     "description": "Professional consulting services in connection with Construction Management/Construction Inspection Services for Contract No. T \u2014 790A: I \u2014 78 Toll Bridge (I \u2014 78 TB) Pennsylvania Pavement Rehabilitation and Stormwater Conveyance System Improvements. Document Download: Request for Proposals",
     "doc_url": "https://www.drjtbc.org/wp-content/uploads/CM-790ARFPFinal.pdf",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827863+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138621+00:00"
   },
   {
     "id": "opp-c466ee9bbd08",
@@ -4400,7 +4383,7 @@
     "description": "Contract No. T100.724 Construction of Grade Separated U \u2014 Turns at Milepost 22.97, 43.03 and 46.07 and Relocation of CCMUA Sewer at Milepost 26.13",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827873+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138627+00:00"
   },
   {
     "id": "opp-365fc949d7a2",
@@ -4417,7 +4400,7 @@
     "description": "Contract No. P200.753 Roadway Resurfacing Milepost 0 to 126 Section 8 and 12 (2027)",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827877+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138630+00:00"
   },
   {
     "id": "opp-850dd5082fce",
@@ -4434,7 +4417,7 @@
     "description": "Contract No. A200.979 Line Striping Installation and Maintenance on the New Jersey Turnpike and Garden State Parkway",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827875+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138629+00:00"
   },
   {
     "id": "opp-692e70166cc2",
@@ -4451,7 +4434,7 @@
     "description": "Notice of Intent Update \u2014 The Newark Bay \u2014 Hudson County Extension Improvements Program: Construction of a New Cable \u2014 Stayed Bridge and Approaches to Remove Traffic from the Existing Newark Bay Bridge",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827884+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138636+00:00"
   },
   {
     "id": "opp-f1db0a13b801",
@@ -4468,7 +4451,7 @@
     "description": "RFP# 26 \u2014 63 \u2014 POSITIVE YOUTH DEVELOPMENT and DETENTION ALTERNATIVE INNOVATION ... View Advertisement",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827914+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138663+00:00"
   },
   {
     "id": "opp-a7fbc21a55d4",
@@ -4485,7 +4468,7 @@
     "description": "RFP# 26 \u2014 64 \u2014 RECOVERY SUPPORT SERVICES IN HOMELESS SHELTERS PROGRAM for the C... View Advertisement",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827917+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138667+00:00"
   },
   {
     "id": "opp-a0b248d08671",
@@ -4502,7 +4485,7 @@
     "description": "Contract No. P100.624 Bridge Repairs and Resurfacing, Milepost 0 to 126 (2027 \u2014 2028)",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827871+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138626+00:00"
   },
   {
     "id": "opp-4579acb38c4c",
@@ -4519,7 +4502,211 @@
     "description": "The intent of this RFP and resulting contract is for the position of Auditor ... View Advertisement",
     "doc_url": "",
     "status": "open",
-    "crawled_at": "2026-12-17T16:18:52.827915+00:00"
+    "crawled_at": "2026-12-18T01:14:51.138665+00:00"
+  },
+  {
+    "id": "opp-b0a8b4c9569f",
+    "title": "2027 \u2014 01 \u2014 Request for Proposals for Arbitrage Calculations Services for the Camden Coun...",
+    "source_id": "county-camden",
+    "source_name": "Camden County Procurements",
+    "county": "Camden",
+    "due_date_raw": "",
+    "due_date": "",
+    "url": "https://procurements.camdencounty.com/procurements/4178",
+    "access_type": "Public access",
+    "record_type": "professional_services",
+    "contract_number": "2027 \u2014 01",
+    "description": "RFP for Arbitrage Calculation Services for the Improvement Authority View Advertisement",
+    "doc_url": "",
+    "status": "open",
+    "crawled_at": "2026-12-18T01:14:32.559730+00:00"
+  },
+  {
+    "id": "opp-34b94aff594b",
+    "title": "2027 \u2014 02 \u2014 Request for Proposals for Annual Financial and Compliance Audits for the Camd...",
+    "source_id": "county-camden",
+    "source_name": "Camden County Procurements",
+    "county": "Camden",
+    "due_date_raw": "",
+    "due_date": "",
+    "url": "https://procurements.camdencounty.com/procurements/4179",
+    "access_type": "Public access",
+    "record_type": "professional_services",
+    "contract_number": "2027 \u2014 02",
+    "description": "RFP for Annual Financial and Compliance Audits for the Improvement Authority View Advertisement",
+    "doc_url": "",
+    "status": "open",
+    "crawled_at": "2026-12-18T01:14:32.559926+00:00"
+  },
+  {
+    "id": "opp-e640ee38349a",
+    "title": "2027 \u2014 03 \u2014 Request for Proposals for Bond Counsel Services for the Camden County Improve...",
+    "source_id": "county-camden",
+    "source_name": "Camden County Procurements",
+    "county": "Camden",
+    "due_date_raw": "",
+    "due_date": "",
+    "url": "https://procurements.camdencounty.com/procurements/4180",
+    "access_type": "Public access",
+    "record_type": "professional_services",
+    "contract_number": "2027 \u2014 03",
+    "description": "RFP for Bond Counsel Services for the Authority View Advertisement",
+    "doc_url": "",
+    "status": "open",
+    "crawled_at": "2026-12-18T01:14:32.560081+00:00"
+  },
+  {
+    "id": "opp-737f29d58204",
+    "title": "2027 \u2014 04 \u2014 Request for Proposals for Financial Printing Services (Bond Offering Document...",
+    "source_id": "county-camden",
+    "source_name": "Camden County Procurements",
+    "county": "Camden",
+    "due_date_raw": "",
+    "due_date": "",
+    "url": "https://procurements.camdencounty.com/procurements/4181",
+    "access_type": "Public access",
+    "record_type": "professional_services",
+    "contract_number": "2027 \u2014 04",
+    "description": "RFP for Financial Printer (Bond Documents) for the Improvement Authority View Advertisement",
+    "doc_url": "",
+    "status": "open",
+    "crawled_at": "2026-12-18T01:14:32.560229+00:00"
+  },
+  {
+    "id": "opp-7375fb3fc74b",
+    "title": "2027 \u2014 05 \u2014 Request for Proposals for Bond Trustee Services for the Camden County Improve...",
+    "source_id": "county-camden",
+    "source_name": "Camden County Procurements",
+    "county": "Camden",
+    "due_date_raw": "",
+    "due_date": "",
+    "url": "https://procurements.camdencounty.com/procurements/4182",
+    "access_type": "Public access",
+    "record_type": "professional_services",
+    "contract_number": "2027 \u2014 05",
+    "description": "RFP for Bond Trustee Services for the Authority View Advertisement",
+    "doc_url": "",
+    "status": "open",
+    "crawled_at": "2026-12-18T01:14:32.560372+00:00"
+  },
+  {
+    "id": "opp-42685c2f685c",
+    "title": "2027 \u2014 06 \u2014 Request for Proposals for Bond Underwriter Services for the Camden County Imp...",
+    "source_id": "county-camden",
+    "source_name": "Camden County Procurements",
+    "county": "Camden",
+    "due_date_raw": "",
+    "due_date": "",
+    "url": "https://procurements.camdencounty.com/procurements/4184",
+    "access_type": "Public access",
+    "record_type": "professional_services",
+    "contract_number": "2027 \u2014 06",
+    "description": "RFP for Bond Underwriter Services for the Authority View Advertisement",
+    "doc_url": "",
+    "status": "open",
+    "crawled_at": "2026-12-18T01:14:32.560525+00:00"
+  },
+  {
+    "id": "opp-305069315ccf",
+    "title": "2027 \u2014 07 \u2014 Request for Proposals for Financial Advisory Services for the Camden County I...",
+    "source_id": "county-camden",
+    "source_name": "Camden County Procurements",
+    "county": "Camden",
+    "due_date_raw": "",
+    "due_date": "",
+    "url": "https://procurements.camdencounty.com/procurements/4185",
+    "access_type": "Public access",
+    "record_type": "professional_services",
+    "contract_number": "2027 \u2014 07",
+    "description": "RFP for Financial Advisory Services for the Improvement Authority View Advertisement",
+    "doc_url": "",
+    "status": "open",
+    "crawled_at": "2026-12-18T01:14:32.560687+00:00"
+  },
+  {
+    "id": "opp-93001b70ba85",
+    "title": "2027 \u2014 08 \u2014 Request for Proposal for General Counsel Services for the Camden County Impro...",
+    "source_id": "county-camden",
+    "source_name": "Camden County Procurements",
+    "county": "Camden",
+    "due_date_raw": "",
+    "due_date": "",
+    "url": "https://procurements.camdencounty.com/procurements/4186",
+    "access_type": "Public access",
+    "record_type": "professional_services",
+    "contract_number": "2027 \u2014 08",
+    "description": "RFP for General Counsel Services for the Improvement Authority View Advertisement",
+    "doc_url": "",
+    "status": "open",
+    "crawled_at": "2026-12-18T01:14:32.560834+00:00"
+  },
+  {
+    "id": "opp-fc7e699a0939",
+    "title": "2027 \u2014 09 \u2014 Request for Proposals for Insurance Broker Services for the Camden County Imp...",
+    "source_id": "county-camden",
+    "source_name": "Camden County Procurements",
+    "county": "Camden",
+    "due_date_raw": "",
+    "due_date": "",
+    "url": "https://procurements.camdencounty.com/procurements/4187",
+    "access_type": "Public access",
+    "record_type": "professional_services",
+    "contract_number": "2027 \u2014 09",
+    "description": "RFP for Insurance Broker Services for the Improvement Authority View Advertisement",
+    "doc_url": "",
+    "status": "open",
+    "crawled_at": "2026-12-18T01:14:32.560983+00:00"
+  },
+  {
+    "id": "opp-ea327ead8aeb",
+    "title": "2027 \u2014 10 \u2014 Request for Proposals for Special Counsel Services for the Camden County Impr...",
+    "source_id": "county-camden",
+    "source_name": "Camden County Procurements",
+    "county": "Camden",
+    "due_date_raw": "",
+    "due_date": "",
+    "url": "https://procurements.camdencounty.com/procurements/4188",
+    "access_type": "Public access",
+    "record_type": "professional_services",
+    "contract_number": "2027 \u2014 10",
+    "description": "RFP for Special Counsel Services for the Improvement Authority View Advertisement",
+    "doc_url": "",
+    "status": "open",
+    "crawled_at": "2026-12-18T01:14:32.561126+00:00"
+  },
+  {
+    "id": "opp-225391269640",
+    "title": "2027 \u2014 11 \u2014 Request for Proposals for Title Agent Services for the Camden County Improvem...",
+    "source_id": "county-camden",
+    "source_name": "Camden County Procurements",
+    "county": "Camden",
+    "due_date_raw": "",
+    "due_date": "",
+    "url": "https://procurements.camdencounty.com/procurements/4189",
+    "access_type": "Public access",
+    "record_type": "professional_services",
+    "contract_number": "2027 \u2014 11",
+    "description": "RFP for Title Agent Services for the Improvement Authority View Advertisement",
+    "doc_url": "",
+    "status": "open",
+    "crawled_at": "2026-12-18T01:14:32.561268+00:00"
+  },
+  {
+    "id": "opp-2b5856dec023",
+    "title": "2027 \u2014 12 \u2014 Request for Proposals for Verification Agent Services for the Camden County I...",
+    "source_id": "county-camden",
+    "source_name": "Camden County Procurements",
+    "county": "Camden",
+    "due_date_raw": "",
+    "due_date": "",
+    "url": "https://procurements.camdencounty.com/procurements/4190",
+    "access_type": "Public access",
+    "record_type": "professional_services",
+    "contract_number": "2027 \u2014 12",
+    "description": "RFP for Verification Services for the Improvement Authority View Advertisement",
+    "doc_url": "",
+    "status": "open",
+    "crawled_at": "2026-12-18T01:14:32.561408+00:00"
   },
   {
     "id": "opp-8c8c555cad3c",
@@ -5183,6 +5370,23 @@
     "doc_url": "",
     "status": "expired",
     "crawled_at": "2026-12-15T15:56:26.074258+00:00"
+  },
+  {
+    "id": "opp-5b81ca0356f1",
+    "title": "INSPECTION, DISASSEMBLY, REHABILITATION, AND RE \u2014 ASSEMBLY OF SIX (6) PUMPS AT VARIOUS LOCATIONS",
+    "source_id": "municipal-trenton",
+    "source_name": "City of Trenton Bid Postings",
+    "county": "Mercer",
+    "due_date_raw": "12/17/2026",
+    "due_date": "12/17/2026",
+    "url": "https://www.trentonnj.org/bids.aspx?bidID=1237",
+    "access_type": "Public access",
+    "record_type": "professional_services",
+    "contract_number": "",
+    "description": "INSPECTION, DISASSEMBLY, REHABILITATION, AND RE \u2014 ASSEMBLY OF SIX (6) PUMPS AT VARIOUS LOCATIONS Bid No. BID2026 \u2014 109 Sealed bids shall be received by Isabel C. Garcia, QPA, Purchasing Agent, for the City of Trenton, County of Mercer, State of New Jersey on DECEMBER 17, 2026, at 11:00 A.M .... [ Re",
+    "doc_url": "",
+    "status": "expired",
+    "crawled_at": "2026-12-17T02:03:32.352156+00:00"
   },
   {
     "id": "opp-8219d4de1bfb",
